@@ -1,0 +1,22 @@
+{
+  "name": "aside",
+  "productName": "Aside",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Private, local, Mac-only meeting copilot that answers through your existing Claude and Antigravity sign-ins.",
+  "main": "main/main.js",
+  "scripts": {
+    "helper": "bash helper/build.sh",
+    "start": "npm run helper && electron .",
+    "test": "node --test \"tests/*.test.js\"",
+    "app": "bash scripts/build-app.sh"
+  },
+  "dependencies": {
+    "dompurify": "^3.2.0",
+    "marked": "^15.0.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.0",
+    "electron": "^39.0.0"
+  }
+}

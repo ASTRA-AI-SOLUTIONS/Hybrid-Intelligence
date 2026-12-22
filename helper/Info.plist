@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>local.aside.audio</string>
+  <key>CFBundleName</key>
+  <string>aside-audio</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Aside listens to your microphone to transcribe what you say in meetings. Audio stays on this Mac.</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>Aside transcribes meeting audio on this Mac.</string>
+  <key>NSAudioCaptureUsageDescription</key>
+  <string>Aside listens to meeting audio to transcribe what other people say. Audio stays on this Mac.</string>
+</dict>
+</plist>

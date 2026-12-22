@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>LSUIElement</key>
+  <true/>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Aside listens to your microphone to transcribe what you say in meetings. Audio stays on this Mac.</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>Aside transcribes meeting audio on this Mac.</string>
+  <key>NSAudioCaptureUsageDescription</key>
+  <string>Aside listens to meeting audio to transcribe what other people say. Audio stays on this Mac.</string>
+  <key>NSScreenCaptureUsageDescription</key>
+  <string>Aside captures meeting audio and, when you ask, a screenshot to answer questions about it.</string>
+</dict>
+</plist>
